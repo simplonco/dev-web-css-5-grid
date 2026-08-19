@@ -72,7 +72,7 @@ La même logique s'applique pour les lignes (pistes horizontales) : On veut **de
   grid-template-rows: 200px 200px;
 ```
 
-![Grid 2nd example](images/grid-2nd-example.png)
+![](images/grid-2nd-example.png)
 
 Mais, attends, est-ce vraiment nécéssaire de répéter 3 fois 200px ?
 Non, on peut utiliser **la fonction repeat** pour définir la même taille plusieurs fois :
@@ -90,27 +90,27 @@ grid-template-columns: 200px 100px 300px;
 grid-template-rows: 100px 300px;
 ```
 
-![Example grid](images/grid-example.png)
+![](images/grid-example.png)
 
 
 ## "Mind the gap"
 
-On aimerait bien mettre un peu d'espace entre les éléments de la grille. Qu'a cela ne tienne, on peut utiliser la propriété `gap` !
+On aimerait bien mettre un peu d'espace entre les éléments de la grille. Qu'à cela ne tienne, on peut utiliser la propriété `gap` !
 
 ```css
 gap: 20px
 ```
 
-![Grid-gap](images/grid-gap.png)
+![](images/grid-gap.png)
 
-**🔬 Expérience**
+### 🔬 Expérience
 
 **Crée une grille** avec **deux colonnes** : une première de **100px** et l'autre de **200px**. 
 Il y aura aussi **3 lignes de 200px chacune**. Les éléments de la grille devront être **espacés de 10px**.
 
 **Ta grille devrait ressembler à ceci :**
 
-![Grid exercise example](images/grid-exercise-example.png)
+![](images/grid-exercise-example.png)
 
 {% capture my_html %}
 <!DOCTYPE html>
@@ -164,7 +164,8 @@ import "./style.css";
   initial_js=my_js
 %}
 
-### Solution
+<details markdown="1">
+  <summary>Solution</summary>
 
 ```css
 .bloc-container {
@@ -175,6 +176,7 @@ import "./style.css";
   text-align: center;
 }
 ```
+</details>
 
 ## "Fractions"
 
@@ -185,7 +187,7 @@ Par exemple, si on veut faire en sorte que chaque colonne prennent 1/3 de la lar
 grid-template-columns: 1fr 1fr 1fr;
 ```
 
-![Grid example frame](images/grid-fr-example.png)
+![](images/grid-fr-example.png)
 
 On pourrait aussi faire en sorte que la deuxième colonne prenne 1/2 de l'espace et les deux autres 1/4 :
 
@@ -193,13 +195,13 @@ On pourrait aussi faire en sorte que la deuxième colonne prenne 1/2 de l'espace
 grid-template-columns: 1fr 2fr 1fr;
 ```
 
-![Grid example frame 2](images/grid-fr-example-2.png)
+![](images/grid-fr-example-2.png)
 
-**🔬 Expérience**
+### 🔬 Expérience
 
 En utilisant l'unité `fr`, crée une grille qui ressemble à ça :
 
-![image](images/grid-fr-exercise.png)
+![](images/grid-fr-exercise.png)
 
 {% capture my_html %}
 <!DOCTYPE html>
@@ -249,7 +251,8 @@ import "./style.css";
   initial_js=my_js
 %}
 
-### Solution
+<details markdown="1">
+  <summary>Solution</summary>
 
 ```css
 .bloc-container {
@@ -262,6 +265,7 @@ import "./style.css";
   text-align: center;
 }
 ```
+</details>
 
 ## Auto-filling
 
@@ -352,7 +356,7 @@ C'est peut être un peu déroutant de dire "l'élément doit s'arrêter à la 4�
 
 ![Grid lines](images/grid-lines-2.png)
 
-**🔬 Expérience**
+### 🔬 Expérience
 
 Essaie de re-créer cette mise en page en utilisant ce que tu viens d'apprendre. Il suffit de changer l'élément 1 et l'élément 2 pour que ça marche ;)
 ![Grid exercise](images/grid-exercise.png)
@@ -409,7 +413,8 @@ import "./style.css";
   initial_js=my_js
 %}
 
-### Solution
+<details markdown="1">
+  <summary>Solution</summary>
 
 ```css
 .element-1 {
@@ -421,6 +426,7 @@ import "./style.css";
   grid-column-end: 3;
 }
 ```
+</details>
 
 ## Minimum et maximum
 
@@ -494,7 +500,7 @@ import "./style.css";
   initial_js=my_js
 %}
 
-**🔬 Experience**
+### 🔬 Experience
 
 Essaie d'enlever du texte ou de mettre ce dernier sur la seconde ligne et tu verras que la taille de la piste s'adapte au contenu.
 Tu peux aussi jouer avec la largeur de la fenêtre pour voir que la piste s'adapte.
@@ -507,10 +513,10 @@ Regardes cette vidéo qui présente des exemples concrets d'utilisation du modul
 
 **A Complete Guide to CSS Grid**
 
-[Lien vers la ressource](https://css-tricks.com/snippets/css/complete-guide-grid/)
+[Lien vers le guide](https://css-tricks.com/snippets/css/complete-guide-grid/)
 {:.alert-info}
 
-**Entraîne-toi**
+### Entraîne-toi
 
 Complète au moins 10 niveaux sur Grid Garden - un jeu pour apprendre CSS Grid
 
@@ -532,80 +538,7 @@ Complète au moins 10 niveaux sur Grid Garden - un jeu pour apprendre CSS Grid
 - Chaque article est constitué d'un titre et d'un paragraphe.
 - Le code pour le violet : #A306B6.
 
-### Solution
+---
 
-Consulte les onglets `index.html` et `style.css` ci-dessous pour voir la solution qui t'est proposée.
-Tu peux aussi ouvrir le code avec CodeSandbox pour plus de lisibilité.
+[Voir la solution](solution){:.alert-info}
 
-{% capture my_html %}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Display Grid | Exercise</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <main>
-        <section>
-            <article>
-                <h2>Title 1</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-            </article>
-            <article>
-                <h2>Title 2</h2>
-                <p>Nulla sint dolor non repellendus veniam nemo voluptatibus voluptas maxime nam animi</p>
-            </article>
-            <article>
-                <h2>Title 3</h2>
-                <p>Hic tempore, debitis quisquam, molestias quas vel corporis magnam fuga.</p>
-            </article>
-        </section>
-    </main>
-</body>
-</html>
-{% endcapture %}
-
-{% capture my_css %}
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    line-height: 1.5;
-    background-color: grey;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-}
-
-main {
-    max-width: 80ch;
-    margin: 0 auto;
-    padding: 1rem;
-    background-color: white;
-}
-
-section {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 1rem;
-}
-
-article {
-    padding: 1rem;
-    background-color: #A306B6;
-    color: white;
-}
-{% endcapture %}
-
-{% capture my_js %}
-import "./style.css";
-{% endcapture %}
-
-{% include playground.html
-  id="challenge-solution"
-  initial_html=my_html
-  initial_css=my_css
-  initial_js=my_js
-%}
